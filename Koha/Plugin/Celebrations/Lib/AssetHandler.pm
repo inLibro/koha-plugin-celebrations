@@ -187,6 +187,11 @@ sub collect_theme_js {
         if (my $opts = $theme_conf->{elements}{$element}{options}) {
             $js_options{$_} = $opts->{$_} for keys %$opts;
         }
+        if (   ref $conf->{elements}{$element}{extra_options} eq 'HASH'
+            && exists $conf->{elements}{$element}{extra_options}{api_namespace} )
+        {
+            $js_options{api_namespace} = $api_ns;
+        }
         if (-e $js_file) {
             push @js_tags, qq{
                 <script src="/api/v1/contrib/$api_ns/static/js/$theme_name/$file_name.js" data-theme="$theme_name"></script>
@@ -210,7 +215,7 @@ sub generate_js_options {
     return '' unless %$js_options;
     my $json_opts = encode_json($js_options);
     return qq{
-        <script>
+        <script data-theme="$theme_name" data-celebrations="options">
             window["${theme_name}ThemeOptions"] = $json_opts;
         </script>
     };

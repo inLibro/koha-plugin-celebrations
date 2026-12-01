@@ -1,5 +1,6 @@
 node_modules/
 *.bundle.js
 *.lock
+package-lock.json
 .bak
-Koha/Plugin/Celebrations/js/celebrations-bundle.js
+celebrations-bundle.js

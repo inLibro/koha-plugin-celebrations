@@ -130,11 +130,9 @@ class ThemeManager {
    * Configure les sliders de quantité (flocons, coeurs, spiders)
    */
   setupQuantitySliders() {
-    ['flocons', 'coeurs', 'spiders'].forEach(type => {
-      const input = getById(`quantite_${type}`);
-      const label = getById(`val_quantite_${type}`);
-
-      if (input && label) {
+    document.querySelectorAll('input[type="range"]').forEach(input => {
+      const label = getById(`val_${input.id}`);
+      if (label) {
         input.addEventListener('input', () => {
           label.textContent = input.value;
         });

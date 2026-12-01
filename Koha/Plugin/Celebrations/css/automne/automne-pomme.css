@@ -1,0 +1,11 @@
+/* Pommes qui apparaissent, se balancent puis tombent */
+.automne-pomme {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    user-select: none;
+    z-index: 9999;
+    will-change: transform;
+    transform-origin: top center;
+}

@@ -47,7 +47,7 @@ export function updateThemeOptions(rawThemes, themeSelect = null, forcedThemeNam
   Object.entries(themeData.elements).forEach(([elementKey, element]) => {
     if (
       element.extra_options &&
-      !Object.values(element.extra_options).some(opt => opt.type === 'ignore')
+      Object.values(element.extra_options).some(opt => opt.type !== 'ignore')
     ) {
       const mainToggle = getById(element.setting);
       const configDiv  = getById(`${elementKey}-config`);

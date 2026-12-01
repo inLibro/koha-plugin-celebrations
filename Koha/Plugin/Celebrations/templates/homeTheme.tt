@@ -1,6 +1,6 @@
 [% INCLUDE 'doc-head-open.inc' %]
 <meta charset="utf-8">
-<title>Koha: Theme Plugin</title>
+<title>Koha: Celebrations Plugin</title>
 <link rel="stylesheet" type="text/css" href="/api/v1/contrib/[% api_namespace | uri %]/static/css/template/homeTheme.css">
 [% INCLUDE 'doc-head-close.inc' %]
 [% INCLUDE 'header.inc' %]
@@ -14,28 +14,40 @@
 
 <div id="doc3">
     <div id="content" class="celebrations-plugin-wrapper">
-            <h1>[% translation.T.title | html %]</h1>
-            <p style="text-align: center">
-               [% translation.T.description1 | html %]
-                <br>
-               [% translation.T.description2 | html %]
-            </p>
 
-            <hr class="separator">
-
-            <div id="themes-list-section" class="themes-list-wrapper">
-                <h2 class="section-title">[% T.prog.titre | html %]</h2>
-                <div id="no-themes-message" class="no-themes" style="display:none;">
-                    [% translation.T.prog.message1 | html %]<br>
-                    [% translation.T.prog.message2 | html %]
-                </div>
-                <div id="themes-grid" class="themes-grid">
-                    <!-- Les thèmes seront injectés ici par JavaScript -->
-                </div>
+        <div class="page-header">
+            <div id="inlibro-header">
+                <p>[% translation.T.extension | html %]</p>
+                <img src="/api/v1/contrib/[% api_namespace | uri %]/static/images/inLibro_[% translation.T.lang | html %].svg" alt="InLibro" id="imgInlibro" />
+                <p class="website">[% translation.T.site_web1 | html %] <a href="https://inlibro.com[% langPrefix %]/koha-plugins/" target="_blank">[% translation.T.site_web2 | html %]</a> [% translation.T.site_web3 | html %]</p>
+                <p>[% translation.T.documentation1 | html %] <a href="https://inlibro.com[% langPrefix %]/extension-koha-celebrations/" target="_blank">[% translation.T.documentation2 | html %]</a>.</p>
             </div>
 
-            <br><br>
-            <hr class="separator">
+            <div class="page-title">
+                <h1>[% translation.T.title | html %]</h1>
+                <p>
+                    [% translation.T.description1 | html %]
+                    <br>
+                    [% translation.T.description2 | html %]
+                </p>
+            </div>
+        </div>
+
+        <hr class="separator">
+
+        <div id="themes-list-section" class="themes-list-wrapper">
+            <h2 class="section-title">[% T.prog.titre | html %]</h2>
+            <div id="no-themes-message" class="no-themes" style="display:none;">
+                [% translation.T.prog.message1 | html %]<br>
+                [% translation.T.prog.message2 | html %]
+            </div>
+            <div id="themes-grid" class="themes-grid">
+                <!-- Les thèmes seront injectés ici par JavaScript -->
+            </div>
+        </div>
+
+        <br><br>
+        <hr class="separator">
 
             <div id="plugin-content">
 
@@ -244,14 +256,6 @@
 
     </div> <!-- /#content -->
 </div> <!-- /#doc3 -->
-
-<hr class="separator">
-<div id="inlibro-header">
-    <p>[% translation.T.extension | html %]</p>
-    <img src='/api/v1/contrib/[% api_namespace | uri %]/static/images/inLibro_[% translation.T.lang | html %].svg' alt="InLibro" id="imgInlibro" />
-    <p class="website">[% translation.T.site_web1 | html %] <a href="https://inlibro.com[% langPrefix %]/koha-plugins/" target="_blank">[% translation.T.site_web2 | html %]</a> [% translation.T.site_web3 | html %]</p>
-    <p>[% translation.T.documentation1 | html %] <a href="https://inlibro.com[% langPrefix %]/extension-koha-celebrations/" target="_blank">[% translation.T.documentation2 | html %]</a>.</p>
-</div>
 
 <script>
   // ---------------------------------------------------------

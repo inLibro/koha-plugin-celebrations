@@ -50,6 +50,7 @@
       "saint-valentin": "Saint-Valentin",
       "paque": "Pâques",
       "feux-artifice": "Feux d’artifice",
+      "automne": "Autumn",
       "debut": "Date de début :",
       "fin": "Date de fin :"
     },
@@ -78,7 +79,9 @@
       "ghost": "Fantômes",
       "spider": "Araignées",
       "egg": "Œufs",
-      "coeur": "Cœurs"
+      "coeur": "Cœurs",
+      "leaf": "Feuilles",
+      "apple": "Pommes"
     },
 
     "emoji": {
@@ -87,6 +90,7 @@
       "saint-valentin": "💝",
       "paque": "🐰",
       "feux-artifice": "🎆",
+      "automne": "🍂",
       "default": "🎨"
     },
 
@@ -129,6 +133,15 @@
       "animation_feux": "Activer l’animation de feux d’artifice 🎆"
     },
 
+    "automne": {
+      "activation_leafs": "Activer la chute de feuilles 🍂",
+      "quantite_feuilles": "Quantité :",
+      "activation_apples": "Activer la chute de pommes 🍎",
+      "quantite_pommes": "Quantité :",
+      "activation_tas": "Activer l'accumulation en tas",
+      "position_tas" : "Position du tas :"
+    },
+
     "option_vitesse": [
       { "key": "vitesse_lent", "label": "Lent" },
       { "key": "vitesse_normale", "label": "Normal" },
@@ -145,6 +158,11 @@
       { "key": "vent_null", "label": "Aucun" },
       { "key": "vent_normale", "label": "Normal" },
       { "key": "vent_fort", "label": "Fort" }
+    ],
+
+    "option_tas": [
+      { "key": "tas_ecran", "label": "Bas de l'écran" },
+      { "key": "tas_page", "label": "Bas de la page" }
     ]
   },
 

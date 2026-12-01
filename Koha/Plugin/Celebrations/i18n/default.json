@@ -1,6 +1,6 @@
 {
   "T": {
-    "extension": "This extension was created by ",
+    "extension": "Plugin created by ",
     "lang": "en",
     "site_web1": "Visit our",
     "site_web2": "website",
@@ -50,6 +50,7 @@
       "saint-valentin": "Valentine's Day",
       "paque": "Easter",
       "feux-artifice": "Fireworks",
+      "automne": "Autumn",
       "debut": "Start date:",
       "fin": "End date:"
     },
@@ -60,6 +61,7 @@
       "saint-valentin": "💝",
       "paque": "🐰",
       "feux-artifice": "🎆",
+      "automne": "🍂",
       "default": "🎨"
     },
 
@@ -87,7 +89,9 @@
       "ghost": "Ghosts",
       "spider": "Spiders",
       "egg": "Eggs",
-      "coeur": "Hearts"
+      "coeur": "Hearts",
+      "leaf": "Leafs",
+      "apple": "Apples"
     },
 
 
@@ -130,6 +134,15 @@
       "animation_feux": "Enable fireworks animation 🎆"
     },
 
+    "automne": {
+      "activation_leafs": "Enable leaf fall 🍂",
+      "quantite_feuilles": "Quantity:",
+      "activation_apples": "Enable apple fall 🍎",
+      "quantite_pommes": "Quantity:",
+      "activation_tas": "Enable pile accumulation",
+      "position_tas" : "Pile position:"
+    },
+
     "option_vitesse": [
       { "key": "vitesse_lent", "label": "Slow" },
       { "key": "vitesse_normale", "label": "Normal" },
@@ -146,6 +159,11 @@
       { "key": "vent_null", "label": "None" },
       { "key": "vent_normale", "label": "Normal" },
       { "key": "vent_fort", "label": "Strong" }
+    ],
+
+    "option_tas": [
+      { "key": "tas_ecran", "label": "Bottom of the screen" },
+      { "key": "tas_page", "label": "Bottom of the page" }
     ]
   },
 
